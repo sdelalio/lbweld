@@ -1,2 +1,44 @@
+# lbweld.com now lives inside weldsolutions.com (Services). Everything here redirects there.
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/laser-welding-guide.html"
+  to = "https://weldsolutions.com/laser-welding-guide.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/quality-glossary.html"
+  to = "https://weldsolutions.com/resources.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/weld-solutions-quality-glossary.pdf"
+  to = "https://weldsolutions.com/weld-solutions-quality-glossary.pdf"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/quality.html"
+  to = "https://weldsolutions.com/services/quality.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/parts.html"
+  to = "https://weldsolutions.com/services/parts.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/about.html"
+  to = "https://weldsolutions.com/about.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/contact.html"
+  to = "https://weldsolutions.com/contact.html"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/*"
+  to = "https://weldsolutions.com/services/"
+  status = 301
+  force = true
